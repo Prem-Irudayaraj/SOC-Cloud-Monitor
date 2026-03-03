@@ -1,0 +1,6 @@
+Timestamp,User,IP,Action,Service
+2026-03-03 08:00,admin,192.168.1.10,Login_Success,Azure-VM
+2026-03-03 08:05,guest,192.168.1.50,Login_Fail,Azure-VM
+2026-03-03 08:10,john,203.0.113.12,S3_Bucket_Access,AWS-S3
+2026-03-03 23:55,hacker,10.0.0.99,Login_Success,Azure-VM
+2026-03-03 23:57,hacker,10.0.0.99,Console_Access,AWS-EC2

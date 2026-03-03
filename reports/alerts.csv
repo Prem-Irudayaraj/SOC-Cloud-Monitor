@@ -1,0 +1,6 @@
+Timestamp,User,IP,Action,Service,Reason
+2026-03-03 08:07,guest,192.168.1.50,Login_Fail,,Multiple failed logins (Local)
+2026-03-03 22:30,admin,192.168.1.10,Login_Success,,Off-hours login (Local)
+2026-03-03 23:55,hacker,10.0.0.99,Login_Success,,Off-hours login (Local)
+2026-03-03 23:55,hacker,10.0.0.99,Login_Success,Azure-VM,Off-hours login (Cloud)
+2026-03-03 23:57,hacker,10.0.0.99,Console_Access,AWS-EC2,Suspicious console access (Cloud)
